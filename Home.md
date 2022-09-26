@@ -65,18 +65,18 @@ C/C++ 难度较大, 且第一层封装的目的就是为了避开这两个语言
 
 显然第二层封装是库, 于是在第二层封装之上, 实现了[三个应用](https://github.com/lanthora/uranus/tree/master/cmd)作为给最终用户使用的产品. 
 
-## uranus-sample
+## 示例程序
 
-示例程序, 展示库的使用方法, 验证底层模块是否正常工作.
+示例程序 uranus-sample, 展示库的使用方法, 验证底层模块是否正常工作.
 
-## uranus-telegram
+## Telegram 机器人
 
-通过 Telegram Bot 上报系统中正在发生的进程创建事件. 监控入侵事件.
+uranus-telegram 通过 Telegram Bot 上报系统中正在发生的进程创建事件. 监控入侵事件.
 这是相对成熟的应用, 目前部署在我的生产环境中. 
 
-## uranus-web
+## 网页应用
 
-以网页的形式展示功能.目前后端工作已经基本完成. 前端 [Venus](https://github.com/lanthora/venus) 尚不可用.
+uranus-web 以网页的形式展示功能.目前后端工作已经基本完成. 前端 [Venus](https://github.com/lanthora/venus) 尚不可用.
 现在非常希望有对本项目感兴趣且有能力进行前端开发的朋友加入, 完成这部分功能.
 在选择前端项目名时, 发现 Uranus 是罗马神话的神, 罗马神话里维纳斯可能是最合适的选择.
 
