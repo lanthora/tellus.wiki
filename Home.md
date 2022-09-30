@@ -104,6 +104,15 @@ make install
 yay -S tellus-git
 ```
 
+## Gentoo
+
+对于 Gentoo 用户，可以添加overlay
+```bash
+eselect-repository enable ArchFeh
+emerge --sync
+emerge -a tellus
+```
+
 # 运行
 
 1. 安装完成后重启系统或手动加载内核模块 hackernel.
