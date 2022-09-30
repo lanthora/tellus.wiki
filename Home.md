@@ -108,7 +108,7 @@ yay -S tellus-git
 
 对于 Gentoo 用户，可以添加overlay
 ```bash
-eselect-repository enable ArchFeh
+eselect repository enable ArchFeh
 emerge --sync
 emerge -a tellus
 ```
