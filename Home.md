@@ -78,6 +78,8 @@ uranus-telegram 通过 Telegram Bot 上报系统中正在发生的进程创建�
 
 uranus-web 以网页的形式展示功能.目前后端工作已经基本完成. 前端 [Venus](https://github.com/lanthora/venus) 尚不可用.
 现在非常希望有对本项目感兴趣且有能力进行前端开发的朋友加入, 完成这部分功能.
+我们通过 [Postman](https://www.postman.com/lanthora/workspace/uranus/collection/22922340-e3057f0a-a9a0-45ae-8f40-58386e73630c) 维护 API,
+并提供了一个可以用于调试的[后端环境](https://uranus.armix.cc/).
 在选择前端项目名时, 发现 Uranus 是罗马神话的神, 罗马神话里维纳斯可能是最合适的选择.
 
 # 安装
@@ -106,7 +108,8 @@ yay -S tellus-git
 
 ## Gentoo
 
-对于 Gentoo 用户，可以添加overlay
+对于 Gentoo 用户,可以添加 overlay
+
 ```bash
 eselect repository enable ArchFeh
 emerge --sync
